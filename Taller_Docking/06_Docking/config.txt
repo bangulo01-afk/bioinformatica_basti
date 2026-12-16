@@ -1,0 +1,11 @@
+center_x = 12.2882
+center_y = -7.1407
+center_z = -3.0086
+
+size_x = 24
+size_y = 24
+size_z = 24
+
+exhaustiveness = 32
+num_modes = 9
+seed = 42
